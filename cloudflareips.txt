@@ -1,6 +1,3 @@
-xsjotholfg.55667711.xyz:443#CF官方优选 xsjotholfg.55667711.xyz
-cjhrvdpmyx.55667711.xyz:443#HK阿里反代 cjhrvdpmyx.55667711.xyz
-zxergcxyyo.55667711.xyz:443#US打瓦反代 zxergcxyyo.55667711.xyz
 img.84546805.xyz:443#联通 img.84546805.xyz
 srg.cf.777791.xyz:443#联通 srg.cf.777791.xyz
 cf.witcorn.eu.org:443#联通 cf.witcorn.eu.org
@@ -18,7 +15,6 @@ www.scayle.com:443#移动 www.scayle.com
 www.spacex.com:443#移动 www.spacex.com
 smapi.xystem138.com:443#移动 smapi.xystem138.com
 89.45.45.144:443#TR 89.45.45.144
-gitlab.com#联通 gitlab.com
 nodejs.org#联通 nodejs.org
 crunchyroll.com#联通 crunchyroll.com
 app.unpkg.com#联通 app.unpkg.com
