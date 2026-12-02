@@ -1,3 +1,6 @@
+xsjotholfg.55667711.xyz:443#CF官方优选 xsjotholfg.55667711.xyz
+cjhrvdpmyx.55667711.xyz:443#HK阿里反代 cjhrvdpmyx.55667711.xyz
+zxergcxyyo.55667711.xyz:443#US打瓦反代 zxergcxyyo.55667711.xyz
 img.84546805.xyz:443#联通 img.84546805.xyz
 srg.cf.777791.xyz:443#联通 srg.cf.777791.xyz
 cf.witcorn.eu.org:443#联通 cf.witcorn.eu.org
@@ -6,7 +9,7 @@ cf.xreak.top:443#联通 cf.xreak.top
 pttime.org:443#联通 pttime.org
 www.npmjs.com:443#联通 www.npmjs.com
 www.speedtest.net:443#联通 www.speedtest.net
-console.vultr.com:443#联通 console.vultr.com
+www.vultr.com:443#联通 www.vultr.com
 vercel.com:443#联通 vercel.com
 stores.staples.com:443#移动 stores.staples.com
 login.rockwellautomation.com:443#移动 login.rockwellautomation.com
