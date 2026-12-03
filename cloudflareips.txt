@@ -7,18 +7,6 @@ pttime.org:443#联通 pttime.org
 www.npmjs.com:443#联通 www.npmjs.com
 www.speedtest.net:443#联通 www.speedtest.net
 www.vultr.com:443#联通 www.vultr.com
-vercel.com:443#联通 vercel.com
-stores.staples.com:443#移动 stores.staples.com
-login.rockwellautomation.com:443#移动 login.rockwellautomation.com
-mogas.com mogas.com:443#移动 mogas.com mogas.com
-www.scayle.com:443#移动 www.scayle.com
-www.spacex.com:443#移动 www.spacex.com
-smapi.xystem138.com:443#移动 smapi.xystem138.com
 89.45.45.144:443#TR 89.45.45.144
-nodejs.org#联通 nodejs.org
-crunchyroll.com#联通 crunchyroll.com
 app.unpkg.com#联通 app.unpkg.com
 kali.download#联通 kali.download
-registry.npmjs.org#联通 registry.npmjs.org
-testingcf.jsdelivr.net#联通 testingcf.jsdelivr.net
-tronscan.org#联通 tronscan.org
