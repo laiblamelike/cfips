@@ -8,5 +8,5 @@ www.npmjs.com:443#联通 www.npmjs.com
 www.speedtest.net:443#联通 www.speedtest.net
 www.vultr.com:443#联通 www.vultr.com
 89.45.45.144:443#TR 89.45.45.144
-app.unpkg.com#联通 app.unpkg.com
-kali.download#联通 kali.download
+app.unpkg.com:443#联通 app.unpkg.com
+kali.download:443#联通 kali.download
