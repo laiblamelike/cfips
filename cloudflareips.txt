@@ -10,3 +10,8 @@ www.vultr.com:443#联通 www.vultr.com
 89.45.45.144:443#TR 89.45.45.144
 app.unpkg.com:443#联通 app.unpkg.com
 kali.download:443#联通 kali.download
+usa.visa.com:443#三网 visa_us
+www.visa.com.tw:443#三网 visa_tw
+www.visa.com.br:443#三网 visa_br
+www.visasoutheasteurope.com:443#三网 visa_al
+www.visaeurope.ch:443#三网 visa_ch
